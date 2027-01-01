@@ -1,0 +1,7 @@
+:root {
+  --navy: #132238; --text: #243246; --muted: #5d6b7e; --line: #e1e6ec; --soft: #f5f7f9; --white: #fff;
+  --accent: #0a6c8f; --accent-dark: #085470; --accent-soft: #e8f3f7;
+  --ok: #1d7a46; --warn: #96600a; --danger: #b3261e;
+  --radius: 6px; --wrap: 1200px;
+  --font: 'IBM Plex Sans', system-ui, sans-serif;
+}
